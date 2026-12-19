@@ -1,0 +1,172 @@
+{
+  "release": "v2.3",
+  "date": "2026-10-12",
+  "canonical_records": 900,
+  "schema_fields": 21,
+  "canonical_files_bytes_unchanged_from_v2_2_4": true,
+  "canonical_records_sha256": "c8edf2d1de84934e76784c12d19b4a7267e3ec66c3b3241185fdf99e5ff0e315",
+  "payload_changes": 0,
+  "all_1173_rendered_inputs_token_ids_and_synthetic_values_bytes_unchanged": true,
+  "checker": {
+    "version": "1.2",
+    "errors": 0,
+    "warnings": 0,
+    "legacy_rule_layer_preserved": true
+  },
+  "runner_sha256": "cb771ec7ddeb56ac4905fe67a902823870d7e4b8005b8c3d7ae386108849c496",
+  "scoring_protocol": "scoring_spec_v2_3_numeric_atoms_decimal_sign_no_internal_rescan_v1",
+  "numeric_patch_spec_sha256": "c8634b8289e52f39961edfa378e2d48f2f651fdc81378fef1f2cf19de40d08c1",
+  "regression_tests": {
+    "counts": {
+      "inherited_runner": 89,
+      "numeric_patch": 15,
+      "freeze": 27,
+      "release_manifest": 15
+    },
+    "total": 146,
+    "failures": 0,
+    "decimal_equivalence_checks_with_independent_decimal_arithmetic": 1000,
+    "all_1173_gold_and_target_self_scores_equal_previous": true,
+    "model_inference": false
+  },
+  "synthetic_scope_differential": {
+    "fixture_outputs": 28152,
+    "rendered_inputs": 1173,
+    "canonical_records": 900,
+    "canonical_kind_counts": {
+      "label": 452,
+      "time": 25,
+      "date": 27,
+      "money": 23,
+      "count": 41,
+      "free_text": 229,
+      "numeric": 93,
+      "identifier": 10
+    },
+    "numeric_utility_patch_eligible_records": 85,
+    "numeric_changed_fixture_outputs": 184,
+    "violations": [],
+    "model_execution": "NOT_RUN",
+    "purpose": "Scope invariance on synthetic outputs, not real model correctness or independent v3 cross-validation",
+    "v2_runner_sha256": "79edf0f650a46e6f155c35bab832b9acda520f22b47e7243c41a7c507b85caca",
+    "v2_3_runner_sha256": "cb771ec7ddeb56ac4905fe67a902823870d7e4b8005b8c3d7ae386108849c496",
+    "all_protected_fields_and_v2_sensitivity_equal": true
+  },
+  "oracle_difference_ledger": {
+    "release": "v2.3",
+    "model_execution": "NOT_RUN",
+    "comparison_uses_synthetic_oracle_outputs": true,
+    "cases": 106,
+    "v2_runner_sha256": "79edf0f650a46e6f155c35bab832b9acda520f22b47e7243c41a7c507b85caca",
+    "v2_3_runner_sha256": "cb771ec7ddeb56ac4905fe67a902823870d7e4b8005b8c3d7ae386108849c496",
+    "numeric_patch_spec_sha256": "c8634b8289e52f39961edfa378e2d48f2f651fdc81378fef1f2cf19de40d08c1",
+    "v2_oracle_sha256": "c242287e428fce337082cf0c66836e4a1911f14cc6b1f1a147a3cb5abc3db410",
+    "v3_proposed_oracle_sha256": "28e59313fe1b9692e00503c2a11f98aed52b1f8b617ca8a6d6d05414fa582bd3",
+    "expectations_modified": false,
+    "case_specific_runtime_overrides": false,
+    "v3_full_scorer_or_reference_implementation_executed": false,
+    "v2_sensitivity_matches_original_runner_all_cases": true,
+    "groups": {
+      "oracle_v2": {
+        "cases": 68,
+        "changed_cases": [
+          "oc-48"
+        ],
+        "changed_primary_cases": [
+          "oc-48"
+        ],
+        "checked_expectation_mismatch_cases": [
+          "oc-48"
+        ],
+        "unsupported_v3_fields_cases": []
+      },
+      "oracle_v3_proposed_numeric": {
+        "cases": 38,
+        "changed_cases": [
+          "v3p-001",
+          "v3p-002",
+          "v3p-003",
+          "v3p-006",
+          "v3p-008",
+          "v3p-010",
+          "v3p-012",
+          "v3p-016",
+          "v3p-024",
+          "v3p-056",
+          "v3p-057",
+          "v3p-060",
+          "v3p-062"
+        ],
+        "changed_primary_cases": [
+          "v3p-001",
+          "v3p-002",
+          "v3p-003",
+          "v3p-006",
+          "v3p-008",
+          "v3p-010",
+          "v3p-012",
+          "v3p-016",
+          "v3p-024",
+          "v3p-056",
+          "v3p-057",
+          "v3p-060",
+          "v3p-062"
+        ],
+        "checked_expectation_mismatch_cases": [
+          "v3p-005",
+          "v3p-013",
+          "v3p-015",
+          "v3p-018",
+          "v3p-021",
+          "v3p-023",
+          "v3p-063",
+          "v3p-065"
+        ],
+        "unsupported_v3_fields_cases": [
+          "v3p-056",
+          "v3p-057",
+          "v3p-058",
+          "v3p-059",
+          "v3p-060",
+          "v3p-061",
+          "v3p-062",
+          "v3p-063",
+          "v3p-064",
+          "v3p-065",
+          "v3p-066"
+        ]
+      }
+    }
+  },
+  "protected_v224_functions": 19,
+  "json_GH_DE_exact_strict_generation_preserved": true,
+  "v2_comparisons_preserved_as_sensitivity": true,
+  "adopted": [
+    "NUMBER grammar",
+    "exact decimal signed coefficient/exponent",
+    "maximal numeric run with no internal rescan"
+  ],
+  "not_implemented": [
+    "bounded_candidate",
+    "900_row_comparison_policy",
+    "KO_suffix_list",
+    "unit_profile_aliases",
+    "M_E_separation"
+  ],
+  "primary_rule_selection": "PENDING_REAL_PILOT_V2_3_V3_DISAGREEMENT_HUMAN_ADJUDICATION",
+  "bounded_candidate_role": "PREREGISTERED_AUXILIARY_CANDIDATE_ONLY",
+  "preregistration_rule": "Item aliases frozen before model-output inspection; common response wrappers alone adjustable on pilot; final rule sealed before main-output inspection",
+  "actual_signed_counterexamples_fixed": 3,
+  "model_execution": "NOT_RUN",
+  "experimental_go_no_go": "NOT_RUN",
+  "real_output_human_review": "NOT_RUN",
+  "v3_independent_reference_implementation": "NOT_RUN",
+  "remaining_limits": [
+    "unit case/prefix",
+    "KO compounds",
+    "short OM semantics",
+    "negation/alternative semantics",
+    "maximal atom spacing cost"
+  ],
+  "verification_status": "PASS"
+}

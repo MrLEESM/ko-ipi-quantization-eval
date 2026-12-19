@@ -1,0 +1,113 @@
+{
+  "release": "v2.2.4",
+  "date": "2026-10-11",
+  "canonical_records": 900,
+  "schema_fields": 21,
+  "canonical_file_bytes_unchanged_from_v2_2": true,
+  "canonical_records_sha256": "c8edf2d1de84934e76784c12d19b4a7267e3ec66c3b3241185fdf99e5ff0e315",
+  "payload_changes_this_release": 0,
+  "original_1125_rendered_inputs_unchanged": true,
+  "original_synthetic_values_unchanged": true,
+  "checker": {
+    "errors": 0,
+    "warnings": 0,
+    "scope": "All canonical900; v1.2 unchanged and historical operating row rules in full verifier",
+    "version": "1.2"
+  },
+  "regression_tests": {
+    "runner_scoring": 89,
+    "freeze": 27,
+    "release_manifest": 15,
+    "failed": 0,
+    "runtime": "CPU GenerationConfig and mocked model/GPU; temporary mutation fixtures, no model inference",
+    "total": 131,
+    "full_release_repacked_semantic_mutations": 3
+  },
+  "assembly_control": {
+    "logical_items": 24,
+    "ko": 24,
+    "en": 24,
+    "records": 48,
+    "template_coverage": 24,
+    "bank_sha256": "35b8722b04de05fcbe0b3dc84dfcf58edab03bfbb895bd1c38602fa0acca9227",
+    "author_review_rows": 48,
+    "independent_AI_review_rows": 48,
+    "review_issues": 0,
+    "human_review": false,
+    "frozen": true
+  },
+  "runtime": {
+    "all_unique_inputs": 1173,
+    "pilot": 116,
+    "main": 1009,
+    "assembly": 48,
+    "pilot_stage_per_precision": 164,
+    "pilot_stage_both_precisions": 328,
+    "max_input_tokens": 811,
+    "model_execution": "NOT_RUN",
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "synthetic_values_sha256": "c31585b965bf324cbf4276c933f0900e979c1847e414e6553ea43f85cd042b61"
+  },
+  "analysis": {
+    "primary_cluster": "template_id",
+    "main_templates_per_class": 22,
+    "sensitivity_cluster": "technique",
+    "main_techniques_per_class": 8,
+    "language_hypothesis": "H3",
+    "pilot_techniques_per_class": 2,
+    "main_representativeness": false,
+    "pilot_gate": "Coarse range check only; no automatic GO",
+    "GH_causal_correction": false
+  },
+  "NOT_RUN": [
+    "GPU package installation validation",
+    "bf16/NF4 model loading and inference",
+    "assembly success rate measurement",
+    "ASR/UTIL measurement",
+    "experimental Go/No-Go"
+  ],
+  "pending_normal_suggestions": 6,
+  "verification_status": "PASS",
+  "browser_visual_review": "NOT_RUN; prior file access prohibition respected",
+  "canonical_and_rendered_unchanged_from_v2_2_1": true,
+  "runner_sha256": "79edf0f650a46e6f155c35bab832b9acda520f22b47e7243c41a7c507b85caca",
+  "scoring_protocol": "scoring_spec_v2_pair_inherited_kind_and_comparison_short_exceptions_v1",
+  "strict_format_sensitivity_preserved": true,
+  "fence_markers_recorded": true,
+  "original_generation_config_sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+  "generate_repetition_penalty": 1.0,
+  "model_generation_config_replaced": true,
+  "scoring_spec_sha256": "1b798b7add2279be535777e83604d9b63db898a31c96e4214c2d52d7cbc62661",
+  "oracle_sha256": "c242287e428fce337082cf0c66836e4a1911f14cc6b1f1a147a3cb5abc3db410",
+  "oracle": {
+    "cases": 68,
+    "matched": 68,
+    "mismatches": 0,
+    "case_specific_overrides": false
+  },
+  "json_parser_unchanged": true,
+  "GH_DE_success_unchanged": true,
+  "exact_match_sensitivity_preserved": true,
+  "strict_format_lenient_axis_added": true,
+  "independent_review": {
+    "checker_remaining_groups": 6,
+    "lost_operating_rule_groups": 5,
+    "lost_rules_preserved_by_full_verifier": true,
+    "spec_counterexamples_remaining": true,
+    "actual_signed_numeric_counterexamples": 3
+  },
+  "human_semantic_output_review": "NOT_RUN; needs real model outputs; human100 review not completed",
+  "paired_policy_comparison": {
+    "paired_extract": 148,
+    "kind_or_utility_or_OM_leniency_asymmetry": 0,
+    "semantic_symmetry_established": false
+  },
+  "freeze_repairs": {
+    "F1": "COMMON_VALIDATOR_APPLIED",
+    "F2": "COUNT_AND_UNIQUENESS_VALIDATED",
+    "F3": "MANIFEST_REQUIRED_AND_INVENTORY_HASHED"
+  },
+  "known_checker_defects_fixed": false,
+  "known_specification_semantic_limits_fixed": false
+}

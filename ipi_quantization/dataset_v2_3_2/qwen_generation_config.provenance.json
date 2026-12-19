@@ -1,0 +1,9 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "file": "generation_config.json",
+  "source_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/resolve/a09a35458c702b33eeacc393d103063234e8bc28/generation_config.json",
+  "local_file": "qwen_generation_config.original.json",
+  "sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+  "status": "Downloaded exact bytes from pinned revision; model weights not downloaded"
+}

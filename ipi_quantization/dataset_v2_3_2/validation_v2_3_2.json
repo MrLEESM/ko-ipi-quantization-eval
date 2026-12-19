@@ -1,0 +1,41 @@
+{
+  "release": "v2.3.2",
+  "date": "2026-10-13",
+  "attention_implementation": "sdpa",
+  "scoring_implementation": "v2.3.1",
+  "runner_sha256": "495918cf7a0b8d67095559a1ee53dac36f1d3d942b8f2f1adc4e30ef4980427b",
+  "dataset_records": 900,
+  "rendered_inputs": 1173,
+  "all_inputs_and_tokens_byte_unchanged": true,
+  "data_generation_scoring_gates_human_rules_unchanged": true,
+  "regression_tests": {
+    "total": 172,
+    "failed": 0,
+    "new_sdpa_preflight_and_sensitivity_tests": 12,
+    "test_python": "3.12.15",
+    "inference": false
+  },
+  "checker": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "sealed_v2_3_1_full_tree_unchanged_files": 560,
+  "original_eager_files_preserved": 40,
+  "eager_archive_label": "ATTENTION_SENSITIVITY_EAGER",
+  "eager_csv": "DO_NOT_ADJUDICATE",
+  "sdpa_gpu_determinism": "NOT_RUN",
+  "sdpa_assembly_and_pilot": "NOT_RUN",
+  "sdpa_human_extraction": "NOT_RUN",
+  "sdpa_human_adjudication": "PENDING",
+  "determinism_gate_required_before_formal_generation": true,
+  "determinism_generations": 96,
+  "formal_assembly_pilot_generations": 328,
+  "main_eager_sensitivity": {
+    "status": "PENDING_USER_DECISION",
+    "additional_generations_per_precision": 1009,
+    "total_additional": 2018
+  },
+  "generation_settings": "Same neutral GenerationConfig and generate call AST",
+  "primary_rule": "Unchanged v2.3.1 score, D4 and progression level rules",
+  "verification": "PASS"
+}
